@@ -36,7 +36,7 @@ Recomendamos o **Google Antigravity**, que tem limites de uso generosos para que
 
 Baixe este repositório do jeito mais simples para você:
 
-- **Com Git:** no terminal, rode `git clone URL_DO_REPOSITORIO`.
+- **Com Git:** no terminal, rode `git clone https://github.com/troc-stack/dio-agent-main.git`.
 - **Sem Git:** no topo desta página, clique no botão verde **Code**, depois em **Download ZIP**, e extraia a pasta.
 
 Depois, abra no harness a pasta do projeto, a que tem o arquivo `AGENTS.md`. O harness lê esse arquivo e o agente já sabe quem é: o seu mentor de estudos da DIO.
