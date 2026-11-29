@@ -232,7 +232,7 @@ dio-agent/
 │   └── youcom-mcp.md
 ├── evidências/
     ├── sql_Injection
-    └── Ubunto
+    └── Ubuntu
 
 ```
 
